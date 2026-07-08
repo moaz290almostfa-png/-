@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نتائج البكالوريا - سوريا</title>
+    <style>
+        /* 🎨 تنسيق الصفحة بالكامل */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tahoma', Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            direction: rtl;
+        }
+
+        .container {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            padding: 50px 40px;
+            max-width: 650px;
+            width: 100%;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #1e2b4a;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #555;
+            font-size: 18px;
+            border-bottom: 2px solid #eaeef5;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .search-box input {
+            padding: 16px 20px;
+            border-radius: 14px;
+            border: 2px solid #dce3ef;
+            font-size: 18px;
+            text-align: center;
+            transition: 0.3s;
+            background: #f8faff;
+        }
+
+        .search-box input:focus {
+            border-color: #1e2b4a;
+            outline: none;
+            background: #ffffff;
+            box-shadow: 0 0 0 4px rgba(30, 43, 74, 0.1);
+        }
+
+        .search-box button {
+            padding: 16px;
+            background: #1e2b4a;
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .search-box button:hover {
+            background: #14213d;
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(30, 43, 74, 0.3);
+        }
+
+        .notice {
+            background: #fef9e7;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 15px;
+            color: #7a6b3d;
+            border-right: 5px solid #f1c40f;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+        .footer a {
+            color: #1e2b4a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* 📱 للجوالات */
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎓 نتائج البكالوريا</h1>
+        <p class="subtitle">أدخل اسمك الثلاثي لتعرف نتيجتك فوراً</p>
+
+        <form class="search-box" action="search.php" method="POST">
+            <input type="text" name="student_name" placeholder="مثال: أحمد علي حسن" required />
+            <button type="submit">🔍 ابحث عن نتيجتي</button>
+        </form>
+
+        <div class="notice">
+            ⏳ يتم تحديث النتائج لحظة بلحظة. إذا لم تجد نتيجتك، سجل اسمك وسنخبرك فور إضافتها.
+        </div>
+
+        <div class="footer">
+            © 2026 جميع الحقوق محفوظة | <a href="mailto:moaz.syria@gmail.com">تواصل معنا</a>
+        </div>
+    </div>
+
+</body>
+</html>
